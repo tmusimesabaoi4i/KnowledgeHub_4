@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "appId": "65fb2aa8-56c4-4b18-8501-9310d9eb9fe5",
+  "appDisplayName": "KnowledgeHub_4",
+  "region": "prod",
+  "environmentId": "4fcc3b0a-c809-edd9-a9f0-2a2c010aacbc",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:5173",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "knowledgecategories": {
+          "entitySetName": "new_knowledgecategories",
+          "logicalName": "new_knowledgecategory"
+        },
+        "knowledgeitems": {
+          "entitySetName": "new_knowledgeitems",
+          "logicalName": "new_knowledgeitem"
+        },
+        "knowledgeattachments": {
+          "entitySetName": "new_knowledgeattachments",
+          "logicalName": "new_knowledgeattachment"
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}

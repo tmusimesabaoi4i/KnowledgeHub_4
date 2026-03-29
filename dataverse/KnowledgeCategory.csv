@@ -1,0 +1,6 @@
+new_categoryname,new_sortorder,new_isactive,new_categorydescription,new_colortoken
+3GPP,1,Yes,3GPP関連の仕様整理、会議メモ、実装観点のナレッジ,blue
+IEEE,2,Yes,IEEE規格や論文、技術整理をまとめるカテゴリ,green
+ペーパーレス,3,Yes,紙資料削減、電子承認、デジタル運用に関するカテゴリ,orange
+会議議事録,4,Yes,会議の議事録テンプレートや記録ルールをまとめるカテゴリ,purple
+その他,5,Yes,上記以外の共通的なナレッジをまとめるカテゴリ,teal
